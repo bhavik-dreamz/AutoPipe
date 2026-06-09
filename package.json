@@ -1,0 +1,19 @@
+{
+  "name": "autopipe",
+  "version": "1.0.0",
+  "description": "Fully automated GitHub Actions pipeline setup — login, workflow, runner, secrets",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "autopipe": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "sodium-native": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
